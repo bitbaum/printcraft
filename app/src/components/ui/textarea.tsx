@@ -1,18 +1,16 @@
-import * as React from 'react';
+'use client';
 
-import { cn } from '@/lib/utils';
+import { DictationField, type DictationFieldProps } from '@bitbaum/chatkit/react';
+import '@bitbaum/chatkit/styles.css';
 
-function Textarea({ className, ...props }: React.ComponentProps<'textarea'>) {
-  return (
-    <textarea
-      data-slot="textarea"
-      className={cn(
-        'flex field-sizing-content min-h-16 w-full rounded-lg border border-input bg-transparent px-2.5 py-2 text-base transition-colors outline-none placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:bg-input/50 disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 md:text-sm dark:bg-input/30 dark:disabled:bg-input/80 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40',
-        className,
-      )}
-      {...props}
-    />
-  );
+/**
+ * Every prose box in PrintCraft is chatkit's DictationField: the microphone,
+ * 16px text and the label/hint/error wiring belong to the package
+ * (fleet AGENTS.md, "The experience belongs to the package"). Pass `label`
+ * instead of wrapping it in a `<Label>`.
+ */
+function Textarea(props: DictationFieldProps) {
+  return <DictationField {...props} />;
 }
 
 export { Textarea };
