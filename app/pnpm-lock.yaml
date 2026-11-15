@@ -39,8 +39,8 @@ importers:
         specifier: ^0.32.1
         version: 0.32.1(2591044828ba8d147569abf045c96aca)
       '@bitbaum/chatkit':
-        specifier: ^0.44.0
-        version: 0.44.0(react@19.2.4)
+        specifier: ^0.44.1
+        version: 0.44.1(react@19.2.4)
       '@bitbaum/design-tokens':
         specifier: ^1.7.1
         version: 1.7.1
@@ -486,8 +486,8 @@ packages:
       next:
         optional: true
 
-  '@bitbaum/chatkit@0.44.0':
-    resolution: {integrity: sha512-T//C3SMZ5x3tG/Sswt1X1P6Vz3OLgKk7wRmivbNrklT4SZ4IHDW30eAHVYCMbz1oeO4vDGKEDQ+zKlPTlsIMVw==}
+  '@bitbaum/chatkit@0.44.1':
+    resolution: {integrity: sha512-qiAU0sEnIYeHjQYEXzY25cu9qDv0B+PqUHaZfuOduQJJ6ztXPrH7saFZqUq3HsKYGj8LNESvJInP0GbJmeScXg==}
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
@@ -5074,7 +5074,7 @@ snapshots:
       drizzle-orm: 0.45.4(@electric-sql/pglite@0.5.14)(@types/pg@8.23.1)(kysely@0.29.8)(pg@8.23.1)
       next: 16.4.1(@babel/core@7.29.7(supports-color@7.2.0))(@types/node@20.19.37)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
 
-  '@bitbaum/chatkit@0.44.0(react@19.2.4)':
+  '@bitbaum/chatkit@0.44.1(react@19.2.4)':
     dependencies:
       '@bitbaum/threadkit': 0.1.2
       pdfjs-dist: 6.5.438
