@@ -60,32 +60,22 @@ export default function NewProjectPage() {
                 required
               />
             </div>
-            <div className="space-y-2">
-              <Label htmlFor="description" className="text-sm text-muted-foreground">
-                Description (optional)
-              </Label>
-              <Textarea
-                id="description"
-                value={description}
-                onChange={(e) => setDescription(e.target.value)}
-                placeholder="What is this artwork for?"
-                rows={2}
-                className="bg-transparent border-white/[0.08]"
-              />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="scene" className="text-sm text-muted-foreground">
-                Scene Description (optional)
-              </Label>
-              <Textarea
-                id="scene"
-                value={sceneDescription}
-                onChange={(e) => setSceneDescription(e.target.value)}
-                placeholder="e.g., Lake Garda at golden hour, green hills, Italian villages"
-                rows={3}
-                className="bg-transparent border-white/[0.08]"
-              />
-            </div>
+            <Textarea
+              id="description"
+              label="Description (optional)"
+              value={description}
+              onValueChange={setDescription}
+              placeholder="What is this artwork for?"
+              rows={2}
+            />
+            <Textarea
+              id="scene"
+              label="Scene Description (optional)"
+              value={sceneDescription}
+              onValueChange={setSceneDescription}
+              placeholder="e.g., Lake Garda at golden hour, green hills, Italian villages"
+              rows={3}
+            />
             <div className="flex gap-3 justify-end pt-2">
               <Button
                 type="button"
